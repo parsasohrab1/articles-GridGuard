@@ -1,5 +1,5 @@
 {
-  "remediation": "Remap AEI novelty reject to EPSR/IJEPES; strengthen class-conditional conformal reliability under covariate shift on UCI grid data",
+  "remediation": "ADVEI insufficient novelty: remap to EPSR/IJEPES; strengthen class-conditional conformal reliability metrics and weighted rules on public UCI grid stability data",
   "host": "Electric Power Systems Research / International Journal of Electrical Power & Energy Systems",
   "reject": "ADVEI-D-26-14101",
   "figs": [
