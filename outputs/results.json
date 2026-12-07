@@ -1,0 +1,775 @@
+{
+  "dataset": {
+    "doi": "10.24432/C5PG66",
+    "url": "https://archive.ics.uci.edu/dataset/471/electrical+grid+stability+simulated+data",
+    "n": 10000,
+    "unstable_share": 0.638
+  },
+  "alpha": 0.05,
+  "no_shift": {
+    "logistic": {
+      "coverage": 0.9499062500000001,
+      "coverage_stable": 0.9454067342181747,
+      "coverage_unstable": 0.9524993040054242,
+      "referred": 0.40471875,
+      "unstable_called_stable": 0.03028125,
+      "mean_size": 1.4047187500000002,
+      "accuracy": 0.81475
+    },
+    "gb": {
+      "coverage": 0.94778125,
+      "coverage_stable": 0.9518295013463531,
+      "coverage_unstable": 0.9454377451819769,
+      "referred": 0.09990625,
+      "unstable_called_stable": 0.03475,
+      "mean_size": 1.0999062499999999,
+      "accuracy": 0.9082187500000001
+    },
+    "mlp": {
+      "coverage": 0.94865625,
+      "coverage_stable": 0.9504118170594443,
+      "coverage_unstable": 0.9476863049452381,
+      "referred": 0.0594375,
+      "unstable_called_stable": 0.03340625,
+      "mean_size": 1.0594375,
+      "accuracy": 0.9275
+    }
+  },
+  "graded_shift": {
+    "reaction_time": {
+      "0.0": {
+        "logistic": {
+          "classwise": {
+            "coverage": 0.952375,
+            "coverage_stable": 0.9528814465333915,
+            "coverage_unstable": 0.9521781497369811,
+            "referred": 0.4114375,
+            "unstable_called_stable": 0.030500000000000006,
+            "mean_size": 1.4114375
+          },
+          "weighted_pooled": {
+            "coverage": 0.95025,
+            "coverage_stable": 0.8973921632913009,
+            "coverage_unstable": 0.9804324657227588,
+            "referred": 0.3715625,
+            "unstable_called_stable": 0.01246875,
+            "mean_size": 1.3715625
+          },
+          "weighted_classwise": {
+            "coverage": 0.95228125,
+            "coverage_stable": 0.9524760851029841,
+            "coverage_unstable": 0.9522820065948967,
+            "referred": 0.40971875,
+            "unstable_called_stable": 0.030437500000000003,
+            "mean_size": 1.4097187500000001
+          }
+        },
+        "gb": {
+          "classwise": {
+            "coverage": 0.94659375,
+            "coverage_stable": 0.9472441237796376,
+            "coverage_unstable": 0.9462620959404596,
+            "referred": 0.09575,
+            "unstable_called_stable": 0.03403125,
+            "mean_size": 1.0957499999999998
+          },
+          "weighted_pooled": {
+            "coverage": 0.947375,
+            "coverage_stable": 0.8930184300818832,
+            "coverage_unstable": 0.9789889754229666,
+            "referred": 0.09675,
+            "unstable_called_stable": 0.013281250000000001,
+            "mean_size": 1.0967500000000001
+          },
+          "weighted_classwise": {
+            "coverage": 0.94675,
+            "coverage_stable": 0.9470896461734181,
+            "coverage_unstable": 0.946617828647494,
+            "referred": 0.096375,
+            "unstable_called_stable": 0.033812499999999995,
+            "mean_size": 1.096375
+          }
+        },
+        "mlp": {
+          "classwise": {
+            "coverage": 0.95396875,
+            "coverage_stable": 0.9548134069470987,
+            "coverage_unstable": 0.9535040782351768,
+            "referred": 0.058031250000000006,
+            "unstable_called_stable": 0.02965625,
+            "mean_size": 1.05803125
+          },
+          "weighted_pooled": {
+            "coverage": 0.9532499999999999,
+            "coverage_stable": 0.9275873413517968,
+            "coverage_unstable": 0.967899145341667,
+            "referred": 0.048562499999999995,
+            "unstable_called_stable": 0.020499999999999997,
+            "mean_size": 1.0485625
+          },
+          "weighted_classwise": {
+            "coverage": 0.95396875,
+            "coverage_stable": 0.9546429000812702,
+            "coverage_unstable": 0.9536147946022018,
+            "referred": 0.05734375,
+            "unstable_called_stable": 0.02959375,
+            "mean_size": 1.05734375
+          }
+        }
+      },
+      "1.0": {
+        "logistic": {
+          "classwise": {
+            "coverage": 0.9760625,
+            "coverage_stable": 0.9118093586351739,
+            "coverage_unstable": 0.9888550911314988,
+            "referred": 0.28403125,
+            "unstable_called_stable": 0.009281250000000001,
+            "mean_size": 1.28403125
+          },
+          "weighted_pooled": {
+            "coverage": 0.9515625,
+            "coverage_stable": 0.7507795332693102,
+            "coverage_unstable": 0.9917094870720169,
+            "referred": 0.15015625,
+            "unstable_called_stable": 0.00690625,
+            "mean_size": 1.1501562500000002
+          },
+          "weighted_classwise": {
+            "coverage": 0.94884375,
+            "coverage_stable": 0.949515785469496,
+            "coverage_unstable": 0.9486364902861988,
+            "referred": 0.27693750000000006,
+            "unstable_called_stable": 0.04278124999999999,
+            "mean_size": 1.2769374999999998
+          }
+        },
+        "gb": {
+          "classwise": {
+            "coverage": 0.96903125,
+            "coverage_stable": 0.9286382639911659,
+            "coverage_unstable": 0.9772690179000155,
+            "referred": 0.06987499999999999,
+            "unstable_called_stable": 0.018875,
+            "mean_size": 1.0698750000000001
+          },
+          "weighted_pooled": {
+            "coverage": 0.94878125,
+            "coverage_stable": 0.7711819457148179,
+            "coverage_unstable": 0.9850255769625078,
+            "referred": 0.01665625,
+            "unstable_called_stable": 0.0124375,
+            "mean_size": 1.01665625
+          },
+          "weighted_classwise": {
+            "coverage": 0.95253125,
+            "coverage_stable": 0.9554225692521925,
+            "coverage_unstable": 0.9519774391501555,
+            "referred": 0.05534375,
+            "unstable_called_stable": 0.039906250000000004,
+            "mean_size": 1.05534375
+          }
+        },
+        "mlp": {
+          "classwise": {
+            "coverage": 0.9722500000000001,
+            "coverage_stable": 0.9167992315084579,
+            "coverage_unstable": 0.9836005867647394,
+            "referred": 0.06787499999999999,
+            "unstable_called_stable": 0.013593750000000002,
+            "mean_size": 1.067875
+          },
+          "weighted_pooled": {
+            "coverage": 0.95090625,
+            "coverage_stable": 0.8130874394453921,
+            "coverage_unstable": 0.9790705247236144,
+            "referred": 0.01878125,
+            "unstable_called_stable": 0.01465625,
+            "mean_size": 1.0094687500000001
+          },
+          "weighted_classwise": {
+            "coverage": 0.9504375,
+            "coverage_stable": 0.954318854197542,
+            "coverage_unstable": 0.949526829210061,
+            "referred": 0.055875,
+            "unstable_called_stable": 0.04184375,
+            "mean_size": 1.055875
+          }
+        }
+      },
+      "2.0": {
+        "logistic": {
+          "classwise": {
+            "coverage": 0.9900312499999999,
+            "coverage_stable": 0.8715780262473825,
+            "coverage_unstable": 0.9987260603656869,
+            "referred": 0.14100000000000001,
+            "unstable_called_stable": 0.0011875,
+            "mean_size": 1.141
+          },
+          "weighted_pooled": {
+            "coverage": 0.94934375,
+            "coverage_stable": 0.3413638359516957,
+            "coverage_unstable": 0.9934919859831322,
+            "referred": 0.010843750000000001,
+            "unstable_called_stable": 0.004,
+            "mean_size": 1.00184375
+          },
+          "weighted_classwise": {
+            "coverage": 0.95396875,
+            "coverage_stable": 0.9467637867943759,
+            "coverage_unstable": 0.9546072526245604,
+            "referred": 0.13290625,
+            "unstable_called_stable": 0.04234375,
+            "mean_size": 1.13290625
+          }
+        },
+        "gb": {
+          "classwise": {
+            "coverage": 0.9861875,
+            "coverage_stable": 0.9187221862855516,
+            "coverage_unstable": 0.9911579999363618,
+            "referred": 0.042249999999999996,
+            "unstable_called_stable": 0.00821875,
+            "mean_size": 1.04225
+          },
+          "weighted_pooled": {
+            "coverage": 0.9516875,
+            "coverage_stable": 0.5531961909389568,
+            "coverage_unstable": 0.9816947509733374,
+            "referred": 0.033343750000000005,
+            "unstable_called_stable": 0.00284375,
+            "mean_size": 0.96665625
+          },
+          "weighted_classwise": {
+            "coverage": 0.9511875000000001,
+            "coverage_stable": 0.9531562699553652,
+            "coverage_unstable": 0.9510009203936457,
+            "referred": 0.01365625,
+            "unstable_called_stable": 0.04478125,
+            "mean_size": 1.01140625
+          }
+        },
+        "mlp": {
+          "classwise": {
+            "coverage": 0.98178125,
+            "coverage_stable": 0.8117234533479518,
+            "coverage_unstable": 0.9949528285501886,
+            "referred": 0.01590625,
+            "unstable_called_stable": 0.0046875,
+            "mean_size": 1.01590625
+          },
+          "weighted_pooled": {
+            "coverage": 0.94428125,
+            "coverage_stable": 0.5134598689123084,
+            "coverage_unstable": 0.9775362822632405,
+            "referred": 0.04546875,
+            "unstable_called_stable": 0.00065625,
+            "mean_size": 0.95453125
+          },
+          "weighted_classwise": {
+            "coverage": 0.9466875,
+            "coverage_stable": 0.9449984113506887,
+            "coverage_unstable": 0.9467282548666426,
+            "referred": 0.0278125,
+            "unstable_called_stable": 0.04378125,
+            "mean_size": 1.0149374999999998
+          }
+        }
+      }
+    },
+    "price_elasticity": {
+      "0.0": {
+        "logistic": {
+          "classwise": {
+            "coverage": 0.9485,
+            "coverage_stable": 0.9489162418613556,
+            "coverage_unstable": 0.9482635513962285,
+            "referred": 0.4155,
+            "unstable_called_stable": 0.03328125,
+            "mean_size": 1.4155
+          },
+          "weighted_pooled": {
+            "coverage": 0.94915625,
+            "coverage_stable": 0.8981482874440431,
+            "coverage_unstable": 0.9774502472481696,
+            "referred": 0.3754375,
+            "unstable_called_stable": 0.0145,
+            "mean_size": 1.3754374999999999
+          },
+          "weighted_classwise": {
+            "coverage": 0.94871875,
+            "coverage_stable": 0.9488834600309388,
+            "coverage_unstable": 0.9486739461412972,
+            "referred": 0.413875,
+            "unstable_called_stable": 0.03303125,
+            "mean_size": 1.413875
+          }
+        },
+        "gb": {
+          "classwise": {
+            "coverage": 0.94840625,
+            "coverage_stable": 0.9451911902790302,
+            "coverage_unstable": 0.9502302011550616,
+            "referred": 0.10621875,
+            "unstable_called_stable": 0.0316875,
+            "mean_size": 1.10621875
+          },
+          "weighted_pooled": {
+            "coverage": 0.947125,
+            "coverage_stable": 0.8924594902353984,
+            "coverage_unstable": 0.9783076288594184,
+            "referred": 0.1005,
+            "unstable_called_stable": 0.01378125,
+            "mean_size": 1.1005
+          },
+          "weighted_classwise": {
+            "coverage": 0.9483124999999999,
+            "coverage_stable": 0.94513761640315,
+            "coverage_unstable": 0.9501603119890071,
+            "referred": 0.10625,
+            "unstable_called_stable": 0.03175,
+            "mean_size": 1.1062500000000002
+          }
+        },
+        "mlp": {
+          "classwise": {
+            "coverage": 0.952375,
+            "coverage_stable": 0.9543266015924683,
+            "coverage_unstable": 0.9512827192118435,
+            "referred": 0.0576875,
+            "unstable_called_stable": 0.031,
+            "mean_size": 1.0576875
+          },
+          "weighted_pooled": {
+            "coverage": 0.95228125,
+            "coverage_stable": 0.9267957486820828,
+            "coverage_unstable": 0.9668669467350223,
+            "referred": 0.04634375,
+            "unstable_called_stable": 0.021093749999999998,
+            "mean_size": 1.0463437500000001
+          },
+          "weighted_classwise": {
+            "coverage": 0.95221875,
+            "coverage_stable": 0.9534597424697264,
+            "coverage_unstable": 0.9515353763625386,
+            "referred": 0.056999999999999995,
+            "unstable_called_stable": 0.03084375,
+            "mean_size": 1.057
+          }
+        }
+      },
+      "1.0": {
+        "logistic": {
+          "classwise": {
+            "coverage": 0.948,
+            "coverage_stable": 0.8223991232972792,
+            "coverage_unstable": 0.9806693568181222,
+            "referred": 0.3121875,
+            "unstable_called_stable": 0.01534375,
+            "mean_size": 1.3121875
+          },
+          "weighted_pooled": {
+            "coverage": 0.9511875000000001,
+            "coverage_stable": 0.7781594716009821,
+            "coverage_unstable": 0.9961779575457138,
+            "referred": 0.30009375000000005,
+            "unstable_called_stable": 0.00303125,
+            "mean_size": 1.3000937499999998
+          },
+          "weighted_classwise": {
+            "coverage": 0.950875,
+            "coverage_stable": 0.9545339625951585,
+            "coverage_unstable": 0.9498350970936527,
+            "referred": 0.47178125,
+            "unstable_called_stable": 0.03984375,
+            "mean_size": 1.4717812499999998
+          }
+        },
+        "gb": {
+          "classwise": {
+            "coverage": 0.9505312499999999,
+            "coverage_stable": 0.8909321255744269,
+            "coverage_unstable": 0.966200058840524,
+            "referred": 0.07275,
+            "unstable_called_stable": 0.026750000000000003,
+            "mean_size": 1.07275
+          },
+          "weighted_pooled": {
+            "coverage": 0.95165625,
+            "coverage_stable": 0.8329920797434489,
+            "coverage_unstable": 0.9829156841913733,
+            "referred": 0.07740625000000001,
+            "unstable_called_stable": 0.01353125,
+            "mean_size": 1.07740625
+          },
+          "weighted_classwise": {
+            "coverage": 0.95303125,
+            "coverage_stable": 0.9528370005359301,
+            "coverage_unstable": 0.9531204637271586,
+            "referred": 0.1139375,
+            "unstable_called_stable": 0.03709375,
+            "mean_size": 1.1139375
+          }
+        },
+        "mlp": {
+          "classwise": {
+            "coverage": 0.95196875,
+            "coverage_stable": 0.8695956222359111,
+            "coverage_unstable": 0.9734130983697469,
+            "referred": 0.06203125,
+            "unstable_called_stable": 0.021187499999999998,
+            "mean_size": 1.06203125
+          },
+          "weighted_pooled": {
+            "coverage": 0.9465,
+            "coverage_stable": 0.8179741900693249,
+            "coverage_unstable": 0.9795807411146302,
+            "referred": 0.049312499999999995,
+            "unstable_called_stable": 0.01565625,
+            "mean_size": 1.0475625000000002
+          },
+          "weighted_classwise": {
+            "coverage": 0.9495625,
+            "coverage_stable": 0.937641694212286,
+            "coverage_unstable": 0.95280834715136,
+            "referred": 0.10190625,
+            "unstable_called_stable": 0.037593749999999995,
+            "mean_size": 1.10190625
+          }
+        }
+      },
+      "2.0": {
+        "logistic": {
+          "classwise": {
+            "coverage": 0.95009375,
+            "coverage_stable": 0.6304306310015265,
+            "coverage_unstable": 0.9952166057752425,
+            "referred": 0.19340625,
+            "unstable_called_stable": 0.0041875,
+            "mean_size": 1.19340625
+          },
+          "weighted_pooled": {
+            "coverage": 0.9585312500000001,
+            "coverage_stable": 0.6700208047814489,
+            "coverage_unstable": 0.9998203770612433,
+            "referred": 0.22993750000000002,
+            "unstable_called_stable": 0.00015625,
+            "mean_size": 1.2299375
+          },
+          "weighted_classwise": {
+            "coverage": 0.9559375,
+            "coverage_stable": 0.965870640468488,
+            "coverage_unstable": 0.9544637116355326,
+            "referred": 0.47462499999999996,
+            "unstable_called_stable": 0.03996875,
+            "mean_size": 1.474625
+          }
+        },
+        "gb": {
+          "classwise": {
+            "coverage": 0.9518437500000001,
+            "coverage_stable": 0.7852018528017198,
+            "coverage_unstable": 0.9754058737044389,
+            "referred": 0.05003125,
+            "unstable_called_stable": 0.0215625,
+            "mean_size": 1.05003125
+          },
+          "weighted_pooled": {
+            "coverage": 0.9583125,
+            "coverage_stable": 0.7460886834855522,
+            "coverage_unstable": 0.9882069375707406,
+            "referred": 0.0695625,
+            "unstable_called_stable": 0.01034375,
+            "mean_size": 1.0695625
+          },
+          "weighted_classwise": {
+            "coverage": 0.9521875,
+            "coverage_stable": 0.9369851027344566,
+            "coverage_unstable": 0.9546091856327288,
+            "referred": 0.1280625,
+            "unstable_called_stable": 0.0398125,
+            "mean_size": 1.1280625
+          }
+        },
+        "mlp": {
+          "classwise": {
+            "coverage": 0.95134375,
+            "coverage_stable": 0.7902865288361438,
+            "coverage_unstable": 0.9737523713347336,
+            "referred": 0.04196875,
+            "unstable_called_stable": 0.023031250000000003,
+            "mean_size": 1.04196875
+          },
+          "weighted_pooled": {
+            "coverage": 0.9454374999999999,
+            "coverage_stable": 0.7166845532357813,
+            "coverage_unstable": 0.9776332497707396,
+            "referred": 0.02684375,
+            "unstable_called_stable": 0.0195625,
+            "mean_size": 1.0264062500000002
+          },
+          "weighted_classwise": {
+            "coverage": 0.9504999999999999,
+            "coverage_stable": 0.9561201056512316,
+            "coverage_unstable": 0.9498536915554345,
+            "referred": 0.108125,
+            "unstable_called_stable": 0.04396875,
+            "mean_size": 1.108125
+          }
+        }
+      }
+    },
+    "consumption": {
+      "0.0": {
+        "logistic": {
+          "classwise": {
+            "coverage": 0.9516875,
+            "coverage_stable": 0.9523806109399952,
+            "coverage_unstable": 0.9513421913331376,
+            "referred": 0.4094375,
+            "unstable_called_stable": 0.030968749999999996,
+            "mean_size": 1.4094375000000001
+          },
+          "weighted_pooled": {
+            "coverage": 0.94815625,
+            "coverage_stable": 0.8982193476160802,
+            "coverage_unstable": 0.9767468862186439,
+            "referred": 0.372625,
+            "unstable_called_stable": 0.01478125,
+            "mean_size": 1.3726249999999998
+          },
+          "weighted_classwise": {
+            "coverage": 0.9514374999999999,
+            "coverage_stable": 0.9523397561418396,
+            "coverage_unstable": 0.9510083477763414,
+            "referred": 0.40825,
+            "unstable_called_stable": 0.0311875,
+            "mean_size": 1.40825
+          }
+        },
+        "gb": {
+          "classwise": {
+            "coverage": 0.95109375,
+            "coverage_stable": 0.9522384630576582,
+            "coverage_unstable": 0.9504637134701681,
+            "referred": 0.1085625,
+            "unstable_called_stable": 0.0314375,
+            "mean_size": 1.1085625000000001
+          },
+          "weighted_pooled": {
+            "coverage": 0.94803125,
+            "coverage_stable": 0.8972007745919368,
+            "coverage_unstable": 0.9773248132592576,
+            "referred": 0.09578125,
+            "unstable_called_stable": 0.014375,
+            "mean_size": 1.09578125
+          },
+          "weighted_classwise": {
+            "coverage": 0.9508749999999999,
+            "coverage_stable": 0.9513177504498881,
+            "coverage_unstable": 0.950666297297379,
+            "referred": 0.10796875,
+            "unstable_called_stable": 0.0313125,
+            "mean_size": 1.10796875
+          }
+        },
+        "mlp": {
+          "classwise": {
+            "coverage": 0.9524375,
+            "coverage_stable": 0.9567199985142425,
+            "coverage_unstable": 0.950058164338313,
+            "referred": 0.058875,
+            "unstable_called_stable": 0.0321875,
+            "mean_size": 1.058875
+          },
+          "weighted_pooled": {
+            "coverage": 0.951875,
+            "coverage_stable": 0.9272531742989392,
+            "coverage_unstable": 0.9656798207892805,
+            "referred": 0.0485,
+            "unstable_called_stable": 0.022156250000000002,
+            "mean_size": 1.0485
+          },
+          "weighted_classwise": {
+            "coverage": 0.9520624999999999,
+            "coverage_stable": 0.9567404195481652,
+            "coverage_unstable": 0.9495028717417929,
+            "referred": 0.05834375,
+            "unstable_called_stable": 0.0325625,
+            "mean_size": 1.0583437500000001
+          }
+        }
+      },
+      "1.0": {
+        "logistic": {
+          "classwise": {
+            "coverage": 0.9453750000000001,
+            "coverage_stable": 0.9390031838714525,
+            "coverage_unstable": 0.9490778449347899,
+            "referred": 0.40115625,
+            "unstable_called_stable": 0.03271875,
+            "mean_size": 1.4011562499999999
+          },
+          "weighted_pooled": {
+            "coverage": 0.9476875,
+            "coverage_stable": 0.8998417911207335,
+            "coverage_unstable": 0.9745498725432757,
+            "referred": 0.38275,
+            "unstable_called_stable": 0.01634375,
+            "mean_size": 1.38275
+          },
+          "weighted_classwise": {
+            "coverage": 0.9448124999999999,
+            "coverage_stable": 0.9425425541762749,
+            "coverage_unstable": 0.9462781894540488,
+            "referred": 0.40909375000000003,
+            "unstable_called_stable": 0.034499999999999996,
+            "mean_size": 1.40909375
+          }
+        },
+        "gb": {
+          "classwise": {
+            "coverage": 0.94721875,
+            "coverage_stable": 0.9504266938834183,
+            "coverage_unstable": 0.9453958515724651,
+            "referred": 0.10465625,
+            "unstable_called_stable": 0.03565625,
+            "mean_size": 1.1046562500000001
+          },
+          "weighted_pooled": {
+            "coverage": 0.9503125000000001,
+            "coverage_stable": 0.9007838201446081,
+            "coverage_unstable": 0.97669525544706,
+            "referred": 0.09753125,
+            "unstable_called_stable": 0.01528125,
+            "mean_size": 1.09753125
+          },
+          "weighted_classwise": {
+            "coverage": 0.94409375,
+            "coverage_stable": 0.9473481530793922,
+            "coverage_unstable": 0.9421879719643687,
+            "referred": 0.09590625,
+            "unstable_called_stable": 0.037750000000000006,
+            "mean_size": 1.09590625
+          }
+        },
+        "mlp": {
+          "classwise": {
+            "coverage": 0.94465625,
+            "coverage_stable": 0.9312356792574246,
+            "coverage_unstable": 0.9518723280210066,
+            "referred": 0.06278125,
+            "unstable_called_stable": 0.031406250000000004,
+            "mean_size": 1.06278125
+          },
+          "weighted_pooled": {
+            "coverage": 0.94303125,
+            "coverage_stable": 0.9034537508593036,
+            "coverage_unstable": 0.9641823020760162,
+            "referred": 0.048062499999999994,
+            "unstable_called_stable": 0.023375,
+            "mean_size": 1.0480625
+          },
+          "weighted_classwise": {
+            "coverage": 0.942125,
+            "coverage_stable": 0.9329231830239968,
+            "coverage_unstable": 0.9471026784070149,
+            "referred": 0.05771875,
+            "unstable_called_stable": 0.03453125,
+            "mean_size": 1.0577187499999998
+          }
+        }
+      },
+      "2.0": {
+        "logistic": {
+          "classwise": {
+            "coverage": 0.94446875,
+            "coverage_stable": 0.9326135173527919,
+            "coverage_unstable": 0.9511760471867039,
+            "referred": 0.39915625,
+            "unstable_called_stable": 0.031625,
+            "mean_size": 1.39915625
+          },
+          "weighted_pooled": {
+            "coverage": 0.9586250000000001,
+            "coverage_stable": 0.9099494227803139,
+            "coverage_unstable": 0.9856111518652333,
+            "referred": 0.435,
+            "unstable_called_stable": 0.0094375,
+            "mean_size": 1.435
+          },
+          "weighted_classwise": {
+            "coverage": 0.95628125,
+            "coverage_stable": 0.9500868949224378,
+            "coverage_unstable": 0.9600205230092995,
+            "referred": 0.45284375,
+            "unstable_called_stable": 0.025937500000000002,
+            "mean_size": 1.45284375
+          }
+        },
+        "gb": {
+          "classwise": {
+            "coverage": 0.9416875,
+            "coverage_stable": 0.9355353158268245,
+            "coverage_unstable": 0.9451720153896783,
+            "referred": 0.09134375,
+            "unstable_called_stable": 0.035062499999999996,
+            "mean_size": 1.09134375
+          },
+          "weighted_pooled": {
+            "coverage": 0.9519375000000001,
+            "coverage_stable": 0.9004027369672873,
+            "coverage_unstable": 0.9811982083404207,
+            "referred": 0.11290624999999999,
+            "unstable_called_stable": 0.01196875,
+            "mean_size": 1.11290625
+          },
+          "weighted_classwise": {
+            "coverage": 0.9527187500000001,
+            "coverage_stable": 0.9506036376424789,
+            "coverage_unstable": 0.9539997088397763,
+            "referred": 0.13043749999999998,
+            "unstable_called_stable": 0.02925,
+            "mean_size": 1.1304374999999998
+          }
+        },
+        "mlp": {
+          "classwise": {
+            "coverage": 0.9481875,
+            "coverage_stable": 0.9257678300205674,
+            "coverage_unstable": 0.9595861326252988,
+            "referred": 0.05709375,
+            "unstable_called_stable": 0.026812500000000003,
+            "mean_size": 1.05709375
+          },
+          "weighted_pooled": {
+            "coverage": 0.94784375,
+            "coverage_stable": 0.8957534051651769,
+            "coverage_unstable": 0.9743971929610125,
+            "referred": 0.06071875,
+            "unstable_called_stable": 0.0170625,
+            "mean_size": 1.06071875
+          },
+          "weighted_classwise": {
+            "coverage": 0.94215625,
+            "coverage_stable": 0.9361865277254464,
+            "coverage_unstable": 0.9450287911306623,
+            "referred": 0.06649999999999999,
+            "unstable_called_stable": 0.03609375,
+            "mean_size": 1.06425
+          }
+        }
+      }
+    }
+  },
+  "disjoint": {
+    "coverage": 1.0,
+    "coverage_stable": 1.0,
+    "coverage_unstable": 1.0,
+    "referred": 1.0,
+    "unstable_called_stable": 0.0,
+    "mean_size": 2.0,
+    "n_test": 2000.0
+  }
+}

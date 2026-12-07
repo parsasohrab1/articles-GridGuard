@@ -1,0 +1,15 @@
+{
+  "remediation": "Remap AEI novelty reject to EPSR/IJEPES; strengthen class-conditional conformal reliability under covariate shift on UCI grid data",
+  "host": "Electric Power Systems Research / International Journal of Electrical Power & Energy Systems",
+  "reject": "ADVEI-D-26-14101",
+  "figs": [
+    "f1.png",
+    "f2.png",
+    "f3.png",
+    "f4.png",
+    "f5.png",
+    "f6.png",
+    "f7.png"
+  ],
+  "ms": "GridGuard-REALDATA-manuscript.docx"
+}
